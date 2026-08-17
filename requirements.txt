@@ -1,0 +1,5 @@
+PySide6
+xhtml2pdf
+mammoth
+spire.doc
+pymupdf
